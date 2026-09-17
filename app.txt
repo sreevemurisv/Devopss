@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Application version 2 - Main
+=======
+Application version 2 - Feature
+>>>>>>> feature
